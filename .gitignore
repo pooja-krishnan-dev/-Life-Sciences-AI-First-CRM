@@ -1,0 +1,23 @@
+# Local config / Environment
+.env
+*.db
+*.log
+test_results.txt
+test_results_utf8.txt
+
+# Node / Vite
+node_modules/
+dist/
+.eslintcache
+.vite
+
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pypy
+
+# Local PostgreSQL portable binaries & databases
+pgsql/
+postgresql-binaries.zip
